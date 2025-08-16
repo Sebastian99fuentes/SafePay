@@ -1,0 +1,6 @@
+{
+  "Users.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.API",
+  "Users.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Application",
+  "Users.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Core",
+  "Users.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure"
+}

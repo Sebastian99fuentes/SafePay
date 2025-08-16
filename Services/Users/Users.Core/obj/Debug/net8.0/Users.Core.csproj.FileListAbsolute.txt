@@ -1,0 +1,11 @@
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\bin\Debug\net8.0\Users.Core.deps.json
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\bin\Debug\net8.0\Users.Core.dll
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\bin\Debug\net8.0\Users.Core.pdb
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\obj\Debug\net8.0\Users.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\obj\Debug\net8.0\Users.Core.AssemblyInfoInputs.cache
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\obj\Debug\net8.0\Users.Core.AssemblyInfo.cs
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\obj\Debug\net8.0\Users.Core.csproj.CoreCompileInputs.cache
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\obj\Debug\net8.0\Users.Core.dll
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\obj\Debug\net8.0\refint\Users.Core.dll
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\obj\Debug\net8.0\Users.Core.pdb
+C:\Users\sebas\Programas\proyecto SafePay\safePay\Services\Users\Users.Core\obj\Debug\net8.0\ref\Users.Core.dll

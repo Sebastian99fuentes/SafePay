@@ -1,0 +1,37 @@
+
+services:
+
+  orderdb:
+      image: mcr.microsoft.com/mssql/server:2022-latest
+      container_name: orderdb   
+      environment:
+        - ACCEPT_EULA=Y
+        - SA_PASSWORD=StrongP@ss123
+      restart: always
+      ports:
+       - "1433:1433"
+      volumes:
+        - orderdb_data:/var/opt/mssql 
+
+      # healthcheck:
+      #   test: ["CMD-SHELL", "/opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P StrongP@ss123 -Q 'SELECT 1'"]
+      #   interval: 10s
+      #   timeout: 10s
+      #   retries: 3
+
+  users.api:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_HTTP_PORTS=8080
+      - "ConnectionStrings__OrderingConnectionString=Server=orderdb;Database=OrderDb;User Id=sa;Password=StrongP@ss123;TrustServerCertificate=True"
+    ports:
+      - "8080:8080"
+    depends_on:
+        - orderdb
+            # condition: service_healthy
+    command: >
+        /bin/sh -c "dotnet ef database update -p ../Ordering.Infrastructure -s ../Ordering.API && dotnet Ordering.API.dll"
+
+volumes:
+ orderdb_data:   
+ orderdb_test_data:   

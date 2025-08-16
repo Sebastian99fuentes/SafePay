@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9DF94B-C3E9-47A3-B843-0B2F13C0E975}|Users.Tests\\Users.Tests.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\users.tests\\webapplication\\customwebaplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9DF94B-C3E9-47A3-B843-0B2F13C0E975}|Users.Tests\\Users.Tests.csproj|solutionrelative:users.tests\\webapplication\\customwebaplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7811AB7D-B225-48F7-AE5A-FE10F7DD07C2}|Services\\Users\\Users.API\\Users.API.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7811AB7D-B225-48F7-AE5A-FE10F7DD07C2}|Services\\Users\\Users.API\\Users.API.csproj|solutionrelative:services\\users\\users.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9DF94B-C3E9-47A3-B843-0B2F13C0E975}|Users.Tests\\Users.Tests.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\users.tests\\integrationtests\\userapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9DF94B-C3E9-47A3-B843-0B2F13C0E975}|Users.Tests\\Users.Tests.csproj|solutionrelative:users.tests\\integrationtests\\userapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.API\\Program.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.API\\Program.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.API\\Program.cs",
+              "RelativeToolTip": "Services\\Users\\Users.API\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T02:59:33.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserApiTests.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Users.Tests\\IntegrationTests\\UserApiTests.cs",
+              "RelativeDocumentMoniker": "Users.Tests\\IntegrationTests\\UserApiTests.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Users.Tests\\IntegrationTests\\UserApiTests.cs",
+              "RelativeToolTip": "Users.Tests\\IntegrationTests\\UserApiTests.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T02:56:15.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomWebAplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Users.Tests\\WebApplication\\CustomWebAplicationFactory.cs",
+              "RelativeDocumentMoniker": "Users.Tests\\WebApplication\\CustomWebAplicationFactory.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Users.Tests\\WebApplication\\CustomWebAplicationFactory.cs",
+              "RelativeToolTip": "Users.Tests\\WebApplication\\CustomWebAplicationFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T02:56:13.54Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

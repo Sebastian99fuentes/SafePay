@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7811AB7D-B225-48F7-AE5A-FE10F7DD07C2}|Services\\Users\\Users.API\\Users.API.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7811AB7D-B225-48F7-AE5A-FE10F7DD07C2}|Services\\Users\\Users.API\\Users.API.csproj|solutionrelative:services\\users\\users.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7811AB7D-B225-48F7-AE5A-FE10F7DD07C2}|Services\\Users\\Users.API\\Users.API.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.api\\extensions\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7811AB7D-B225-48F7-AE5A-FE10F7DD07C2}|Services\\Users\\Users.API\\Users.API.csproj|solutionrelative:services\\users\\users.api\\extensions\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.infraestructure\\data\\userfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|solutionrelative:services\\users\\users.infraestructure\\data\\userfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.infraestructure\\data\\usercontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|solutionrelative:services\\users\\users.infraestructure\\data\\usercontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.infraestructure\\data\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|solutionrelative:services\\users\\users.infraestructure\\data\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.infraestructure\\migrations\\20250815012733_initialcreate_postgres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|solutionrelative:services\\users\\users.infraestructure\\migrations\\20250815012733_initialcreate_postgres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.infraestructure\\migrations\\usercontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|solutionrelative:services\\users\\users.infraestructure\\migrations\\usercontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.infraestructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|solutionrelative:services\\users\\users.infraestructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.infraestructure\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|solutionrelative:services\\users\\users.infraestructure\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.infraestructure\\extensions\\infraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{298B95A6-4709-424C-88A4-7FCB3F04907B}|Services\\Users\\Users.Infraestructure\\Users.Infraestructure.csproj|solutionrelative:services\\users\\users.infraestructure\\extensions\\infraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7811AB7D-B225-48F7-AE5A-FE10F7DD07C2}|Services\\Users\\Users.API\\Users.API.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\services\\users\\users.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7811AB7D-B225-48F7-AE5A-FE10F7DD07C2}|Services\\Users\\Users.API\\Users.API.csproj|solutionrelative:services\\users\\users.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9DF94B-C3E9-47A3-B843-0B2F13C0E975}|Users.Tests\\Users.Tests.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\users.tests\\integrationtests\\userapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9DF94B-C3E9-47A3-B843-0B2F13C0E975}|Users.Tests\\Users.Tests.csproj|solutionrelative:users.tests\\integrationtests\\userapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9DF94B-C3E9-47A3-B843-0B2F13C0E975}|Users.Tests\\Users.Tests.csproj|c:\\users\\sebas\\programas\\proyecto safepay\\safepay\\users.tests\\webapplication\\customwebaplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9DF94B-C3E9-47A3-B843-0B2F13C0E975}|Users.Tests\\Users.Tests.csproj|solutionrelative:users.tests\\webapplication\\customwebaplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserFactory.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Data\\UserFactory.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.Infraestructure\\Data\\UserFactory.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Data\\UserFactory.cs",
+              "RelativeToolTip": "Services\\Users\\Users.Infraestructure\\Data\\UserFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:40:04.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserContext.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Data\\UserContext.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.Infraestructure\\Data\\UserContext.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Data\\UserContext.cs",
+              "RelativeToolTip": "Services\\Users\\Users.Infraestructure\\Data\\UserContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:39:57.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250815012733_InitialCreate_Postgres.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Migrations\\20250815012733_InitialCreate_Postgres.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.Infraestructure\\Migrations\\20250815012733_InitialCreate_Postgres.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Migrations\\20250815012733_InitialCreate_Postgres.cs",
+              "RelativeToolTip": "Services\\Users\\Users.Infraestructure\\Migrations\\20250815012733_InitialCreate_Postgres.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:39:55.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Migrations\\UserContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.Infraestructure\\Migrations\\UserContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Migrations\\UserContextModelSnapshot.cs",
+              "RelativeToolTip": "Services\\Users\\Users.Infraestructure\\Migrations\\UserContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:39:54.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.Infraestructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Services\\Users\\Users.Infraestructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:39:51.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Repositories\\RepositoryBase.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.Infraestructure\\Repositories\\RepositoryBase.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Repositories\\RepositoryBase.cs",
+              "RelativeToolTip": "Services\\Users\\Users.Infraestructure\\Repositories\\RepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:39:50.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.API\\Extensions\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.API\\Extensions\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.API\\Extensions\\DatabaseInitializer.cs",
+              "RelativeToolTip": "Services\\Users\\Users.API\\Extensions\\DatabaseInitializer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:12:00.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.API\\Program.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.API\\Program.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.API\\Program.cs",
+              "RelativeToolTip": "Services\\Users\\Users.API\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:09:29.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Services\\Users\\Users.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:26:31.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserApiTests.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Users.Tests\\IntegrationTests\\UserApiTests.cs",
+              "RelativeDocumentMoniker": "Users.Tests\\IntegrationTests\\UserApiTests.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Users.Tests\\IntegrationTests\\UserApiTests.cs",
+              "RelativeToolTip": "Users.Tests\\IntegrationTests\\UserApiTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:25:19.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserContextSeed.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Data\\UserContextSeed.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.Infraestructure\\Data\\UserContextSeed.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Data\\UserContextSeed.cs",
+              "RelativeToolTip": "Services\\Users\\Users.Infraestructure\\Data\\UserContextSeed.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:16:25.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomWebAplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Users.Tests\\WebApplication\\CustomWebAplicationFactory.cs",
+              "RelativeDocumentMoniker": "Users.Tests\\WebApplication\\CustomWebAplicationFactory.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Users.Tests\\WebApplication\\CustomWebAplicationFactory.cs",
+              "RelativeToolTip": "Users.Tests\\WebApplication\\CustomWebAplicationFactory.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:13:50.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InfraService.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Extensions\\InfraService.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\Users.Infraestructure\\Extensions\\InfraService.cs",
+              "ToolTip": "C:\\Users\\sebas\\Programas\\proyecto SafePay\\safePay\\Services\\Users\\Users.Infraestructure\\Extensions\\InfraService.cs*",
+              "RelativeToolTip": "Services\\Users\\Users.Infraestructure\\Extensions\\InfraService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:09:15.952Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

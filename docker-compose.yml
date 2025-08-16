@@ -1,0 +1,37 @@
+services:
+   orderdb:
+      image: mcr.microsoft.com/mssql/server:2022-latest
+      container_name: orderdb   
+      environment:
+        - ACCEPT_EULA=Y
+        - SA_PASSWORD=StrongP@ss123
+      restart: always
+      ports:
+       - "1433:1433"
+      volumes:
+        - orderdb_data:/var/opt/mssql 
+      # healthcheck:
+      #   test: ["CMD-SHELL", "/opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P StrongP@ss123 -Q 'SELECT 1'"]
+      #   interval: 15s
+      #   timeout: 15s
+      #   retries: 5
+      #   start_period: 30s
+   orderdb_test:
+       image: mcr.microsoft.com/mssql/server:2022-latest
+       container_name: orderdb_test
+       environment:
+         - ACCEPT_EULA=Y
+         - SA_PASSWORD=StrongP@ss123
+       restart: always
+       ports:
+         - "1435:1433"  # puerto distinto al del contenedor principal
+       volumes:
+         - orderdb_test_data:/var/opt/mssql
+
+   users.api:
+     image: ${DOCKER_REGISTRY-}usersapi
+     build:
+       context: .
+       dockerfile: Services/Users/Users.API/Dockerfile
+     ports:
+      - "8080:8080"
